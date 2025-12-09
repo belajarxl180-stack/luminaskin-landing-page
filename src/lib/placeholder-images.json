@@ -44,39 +44,39 @@
     },
     {
       "id": "gallery-1",
-      "description": "Close-up shot of the skincare product.",
-      "imageUrl": "https://images.unsplash.com/photo-1615396899839-c99c121888b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3NtZXRpYyUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MjIwMjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cosmetic product"
+      "description": "Skincare product with orange slices",
+      "imageUrl": "https://images.unsplash.com/photo-1600859607629-8a4e3803b0c2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "skincare product"
     },
     {
       "id": "gallery-2",
-      "description": "Beauty photography featuring the product texture.",
-      "imageUrl": "https://images.unsplash.com/photo-1509624776920-0fac24a9dfda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxza2luY2FyZSUyMHRleHR1cmV8ZW58MHx8fHwxNzY1MTYxNzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "skincare texture"
+      "description": "Skincare bottles on a white background.",
+      "imageUrl": "https://images.unsplash.com/photo-1556228720-19b0a724f385?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "skincare bottles"
     },
     {
       "id": "gallery-3",
-      "description": "Product shown with natural ingredients.",
-      "imageUrl": "https://images.unsplash.com/photo-1714218740879-3dc44c7aa514?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9kdWN0JTIwbmF0dXJhbHxlbnwwfHx8fDE3NjUyNDUxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "product natural"
+      "description": "A set of cosmetic products on a peach background.",
+      "imageUrl": "https://images.unsplash.com/photo-1598440947619-2111d39b3cad?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "cosmetic products"
     },
     {
       "id": "gallery-4",
-      "description": "Lifestyle shot of the product on a vanity.",
-      "imageUrl": "https://images.unsplash.com/photo-1717154316166-413b93957291?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzY1MjQ1MTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beauty lifestyle"
+      "description": "Skincare product on display with a cloth background.",
+      "imageUrl": "https://images.unsplash.com/photo-1631739529245-843c3a4f4b23?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "skincare display"
     },
     {
       "id": "gallery-5",
-      "description": "A hand holding the serum bottle.",
-      "imageUrl": "https://images.unsplash.com/photo-1544027993-37dbfe43562a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kJTIwaG9sZGluZ3xlbnwwfHx8fDE3NjUyNDUxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "hand holding"
+      "description": "Dropper with serum over a petri dish",
+      "imageUrl": "https://images.unsplash.com/photo-1608042315753-b3d5b0a3839d?q=80&w=1968&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "serum dropper"
     },
     {
       "id": "gallery-6",
-      "description": "A flatlay of the product with flowers.",
-      "imageUrl": "https://images.unsplash.com/photo-1663042092427-fde6ca201ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMGZsYXRsYXl8ZW58MHx8fHwxNzY1MTYxNzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "product flatlay"
+      "description": "A collection of different skincare products.",
+      "imageUrl": "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "skincare collection"
     }
   ]
 }
