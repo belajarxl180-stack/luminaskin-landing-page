@@ -41,6 +41,42 @@
       "description": "Avatar for a testimonial from Dewi.",
       "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1MTUzODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman smiling"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Produk skincare di rak",
+      "imageUrl": "https://images.unsplash.com/photo-1590392147992-523e03bdd8ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MTkwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Botol-botol skincare",
+      "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MTkwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Set produk kosmetik",
+      "imageUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MTkwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Produk skincare dengan latar kain",
+      "imageUrl": "https://images.unsplash.com/photo-1617814143444-e283c7a33630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MTkwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Pipet dengan serum",
+      "imageUrl": "https://images.unsplash.com/photo-1608571143926-7a1a7092c206?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJ1bSUyMGJvdHRsZXxlbnwwfHx8fDE3NjUxNTA0MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serum bottle"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Koleksi produk skincare",
+      "imageUrl": "https://images.unsplash.com/photo-1552046122-03184de85e08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxM3x8c2tpbmNhcmUlMjBwcm9kdWN0fGVufDB8fHx8MTc2NTE5MDAxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
     }
   ]
 }

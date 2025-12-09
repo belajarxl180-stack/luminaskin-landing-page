@@ -1,13 +1,8 @@
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
-const galleryImages = [
-  { id: "gallery-1", src: "/images/skincare-1.jpg", alt: "Produk skincare di rak" },
-  { id: "gallery-2", src: "/images/skincare-2.jpg", alt: "Botol-botol skincare" },
-  { id: "gallery-3", src: "/images/skincare-3.jpg", alt: "Set produk kosmetik" },
-  { id: "gallery-4", src: "/images/skincare-4.jpg", alt: "Produk skincare dengan latar kain" },
-  { id: "gallery-5", src: "/images/skincare-5.jpg", alt: "Pipet dengan serum" },
-  { id: "gallery-6", src: "/images/skincare-6.jpg", alt: "Koleksi produk skincare" },
-];
+const galleryImageIds = ["gallery-1", "gallery-2", "gallery-3", "gallery-4", "gallery-5", "gallery-6"];
+const galleryImages = PlaceHolderImages.filter(p => galleryImageIds.includes(p.id));
 
 export function Gallery() {
   return (
@@ -19,11 +14,12 @@ export function Gallery() {
         {galleryImages.map((image) => (
           <div key={image.id} className="overflow-hidden rounded-xl">
             <Image
-              src={image.src}
-              alt={image.alt}
+              src={image.imageUrl}
+              alt={image.description}
               width={400}
               height={400}
               className="aspect-square object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 ease-in-out"
+              data-ai-hint={image.imageHint}
             />
           </div>
         ))}
