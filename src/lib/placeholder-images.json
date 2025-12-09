@@ -41,42 +41,6 @@
       "description": "Avatar for a testimonial from Dewi.",
       "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1MTUzODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman smiling"
-    },
-    {
-      "id": "gallery-1",
-      "description": "Skincare product with orange slices",
-      "imageUrl": "https://images.unsplash.com/photo-1600859607629-8a4e3803b0c2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "skincare product"
-    },
-    {
-      "id": "gallery-2",
-      "description": "Skincare bottles on a white background.",
-      "imageUrl": "https://images.unsplash.com/photo-1556228720-19b0a724f385?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "skincare bottles"
-    },
-    {
-      "id": "gallery-3",
-      "description": "A set of cosmetic products on a peach background.",
-      "imageUrl": "https://images.unsplash.com/photo-1598440947619-2111d39b3cad?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "cosmetic products"
-    },
-    {
-      "id": "gallery-4",
-      "description": "Skincare product on display with a cloth background.",
-      "imageUrl": "https://images.unsplash.com/photo-1631739529245-843c3a4f4b23?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "skincare display"
-    },
-    {
-      "id": "gallery-5",
-      "description": "Dropper with serum over a petri dish",
-      "imageUrl": "https://images.unsplash.com/photo-1608042315753-b3d5b0a3839d?q=80&w=1968&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "serum dropper"
-    },
-    {
-      "id": "gallery-6",
-      "description": "A collection of different skincare products.",
-      "imageUrl": "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "skincare collection"
     }
   ]
 }
