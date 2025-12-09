@@ -41,6 +41,42 @@
       "description": "Avatar for a testimonial from Dewi.",
       "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1MTUzODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman smiling"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Skincare product on a reflective surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1608571423923-463e260a24f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MjQzMjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Woman applying skincare product.",
+      "imageUrl": "https://images.unsplash.com/photo-1563806320959-5062144f6f05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxza2luY2FyZXxlbnwwfHx8fDE3NjUyNDM4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare application"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A set of cosmetic bottles.",
+      "imageUrl": "https://images.unsplash.com/photo-1556228852-6d45a7d8e41a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxza2luY2FyZSUyMHBhY2thZ2luZ3xlbnwwfHx8fDE3NjUyNDM4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare packaging"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Close-up of a serum dropper.",
+      "imageUrl": "https://images.unsplash.com/photo-1630739035252-25e227092c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJ1bSUyMGRyb3BwZXJ8ZW58MHx8fHwxNzY1MjQzOTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serum dropper"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Natural ingredients for skincare.",
+      "imageUrl": "https://images.unsplash.com/photo-1607528971899-2d8979b053c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuYXR1cmFsJTIwc2tpbmNhcmV8ZW58MHx8fHwxNzY1MjQ0MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "natural skincare"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Person with glowing, healthy skin.",
+      "imageUrl": "https://images.unsplash.com/photo-1615221081545-54e760a0a574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwc2tpbnxlbnwwfHx8fDE3NjUyNDQwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy skin"
     }
   ]
 }
