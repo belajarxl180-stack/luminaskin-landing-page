@@ -8,11 +8,20 @@ const heroImage = PlaceHolderImages.find(p => p.id === 'hero-product');
 
 export function Hero() {
   return (
-    <section className="container mx-auto px-4 py-16 sm:py-24 lg:py-32">
-      <div className="grid lg:grid-cols-2 lg:gap-16 items-center">
+    <section 
+      className="container mx-auto px-4 py-16 sm:py-24 lg:py-32 relative"
+      style={{
+        backgroundImage: "url('https://i.imgur.com/s64x6Im.jpeg')",
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        borderRadius: '0.5rem',
+      }}
+    >
+      <div className="absolute inset-0 bg-white/50 dark:bg-black/50" style={{ borderRadius: '0.5rem' }}></div>
+      <div className="grid lg:grid-cols-2 lg:gap-16 items-center relative z-10">
         <div className="flex flex-col gap-6 lg:gap-8 text-center lg:text-left">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl font-headline">
-            ✨ Bright & Healthy Skin in 7 Days
+            Get Your Glow On
           </h1>
           <p className="max-w-xl mx-auto lg:mx-0 text-lg text-muted-foreground">
             Serum with a natural formula that is safe for sensitive skin & effectively reduces dark spots.
