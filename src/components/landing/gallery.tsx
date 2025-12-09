@@ -1,8 +1,13 @@
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
-const galleryImageIds = ["gallery-1", "gallery-2", "gallery-3", "gallery-4", "gallery-5", "gallery-6"];
-const galleryImages = PlaceHolderImages.filter(p => galleryImageIds.includes(p.id));
+const galleryImages = [
+  { id: "gallery-1", src: "/images/skincare-1.jpg", alt: "Skincare product on a reflective surface.", hint: "skincare product" },
+  { id: "gallery-2", src: "/images/skincare-2.jpg", alt: "Collection of skincare bottles.", hint: "skincare bottles" },
+  { id: "gallery-3", src: "/images/skincare-3.jpg", alt: "Cosmetic product set against a minimal background.", hint: "cosmetic set" },
+  { id: "gallery-4", src: "/images/skincare-4.jpg", alt: "Skincare product with a fabric background.", hint: "skincare background" },
+  { id: "gallery-5", src: "/images/skincare-5.jpg", alt: "Dropper with serum.", hint: "serum dropper" },
+  { id: "gallery-6", src: "/images/skincare-6.jpg", alt: "A collection of various skincare products.", hint: "skincare collection" },
+];
 
 export function Gallery() {
   return (
@@ -14,12 +19,12 @@ export function Gallery() {
         {galleryImages.map((image) => (
           <div key={image.id} className="overflow-hidden rounded-xl">
             <Image
-              src={image.imageUrl}
-              alt={image.description}
+              src={image.src}
+              alt={image.alt}
               width={400}
               height={400}
               className="aspect-square object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 ease-in-out"
-              data-ai-hint={image.imageHint}
+              data-ai-hint={image.hint}
             />
           </div>
         ))}
