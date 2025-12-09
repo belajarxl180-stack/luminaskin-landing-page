@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-product",
+      "description": "A minimalist mockup of a skincare serum bottle against a soft gradient pink background.",
+      "imageUrl": "https://images.unsplash.com/photo-1585652757141-8837d676fac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MTkwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "details-product",
+      "description": "A minimal cosmetic bottle mockup for product details.",
+      "imageUrl": "https://images.unsplash.com/photo-1715027155125-810cb995203f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZXJ1bSUyMGJvdHRsZXxlbnwwfHx8fDE3NjUxNTA0MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serum bottle"
+    },
+    {
+      "id": "before-shot",
+      "description": "A person's face showing skin blemishes before using the product.",
+      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzY1MTY2NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "after-shot",
+      "description": "The same person's face with clearer, glowing skin after using the product.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHNtaWxlfGVufDB8fHx8MTc2NTE3MTMyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smile"
+    },
+    {
+      "id": "testimonial-rina",
+      "description": "Avatar for a testimonial from Rina.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTIzMzE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-alya",
+      "description": "Avatar for a testimonial from Alya.",
+      "imageUrl": "https://images.unsplash.com/photo-1656582117510-3a177bf866c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwaGFwcHl8ZW58MHx8fHwxNzY1MTIwMTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "testimonial-dewi",
+      "description": "Avatar for a testimonial from Dewi.",
+      "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1MTUzODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Close-up shot of the skincare product.",
+      "imageUrl": "https://images.unsplash.com/photo-1615396899839-c99c121888b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3NtZXRpYyUyMHByb2R1Y3R8ZW58MHx8fHwxNzY1MjIwMjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetic product"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Beauty photography featuring the product texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1509624776920-0fac24a9dfda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxza2luY2FyZSUyMHRleHR1cmV8ZW58MHx8fHwxNzY1MTYxNzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare texture"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Product shown with natural ingredients.",
+      "imageUrl": "https://images.unsplash.com/photo-1714218740879-3dc44c7aa514?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9kdWN0JTIwbmF0dXJhbHxlbnwwfHx8fDE3NjUyNDUxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product natural"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Lifestyle shot of the product on a vanity.",
+      "imageUrl": "https://images.unsplash.com/photo-1717154316166-413b93957291?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzY1MjQ1MTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beauty lifestyle"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A hand holding the serum bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1544027993-37dbfe43562a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kJTIwaG9sZGluZ3xlbnwwfHx8fDE3NjUyNDUxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand holding"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A flatlay of the product with flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1663042092427-fde6ca201ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMGZsYXRsYXl8ZW58MHx8fHwxNzY1MTYxNzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product flatlay"
+    }
+  ]
 }
