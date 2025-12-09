@@ -24,7 +24,7 @@ export function Gallery() {
               alt={image.alt}
               width={400}
               height={400}
-              className="aspect-square object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 ease-in-out light-shadow-reveal"
+              className="aspect-square object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 ease-in-out"
               style={{ transitionDelay: `${index * 100}ms` }}
               data-ai-hint={image.hint}
             />
