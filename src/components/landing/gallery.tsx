@@ -18,11 +18,12 @@ export function Gallery() {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
         {galleryImages.map((image) => (
           <div key={image.id} className="overflow-hidden rounded-xl">
-            <Image
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={image.src}
               alt={image.alt}
-              width={400}
-              height={400}
+              width="400"
+              height="400"
               className="aspect-square object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 ease-in-out"
             />
           </div>
