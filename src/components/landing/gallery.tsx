@@ -16,7 +16,7 @@ export function Gallery() {
   return (
     <section className="container mx-auto px-4 py-16 sm:py-24 text-center">
       <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline mb-12">
-        Our Product in Detail
+        Our product & life
       </h2>
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
         {galleryImages.map((image) => (

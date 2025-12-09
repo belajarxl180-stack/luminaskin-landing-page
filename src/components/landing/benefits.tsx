@@ -1,19 +1,19 @@
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { Sparkles, Droplets, Zap } from "lucide-react";
+import { Sparkles, Droplets, Leaf } from "lucide-react";
 
 const benefits = [
   {
-    icon: <Zap className="h-8 w-8 text-[#B76E79]" />,
+    icon: <Leaf className="h-8 w-8 text-primary" />,
     title: "Brighten skin",
     description: "Helps fade dark spots in 7 days.",
   },
   {
-    icon: <Sparkles className="h-8 w-8 text-[#B76E79]" />,
+    icon: <Sparkles className="h-8 w-8 text-primary" />,
     title: "Reduce acne",
     description: "Relieves inflammation and accelerates healing.",
   },
   {
-    icon: <Droplets className="h-8 w-8 text-[#B76E79]" />,
+    icon: <Droplets className="h-8 w-8 text-primary" />,
     title: "Intensive moisturizing",
     description: "Hydrating without the sticky feeling.",
   },

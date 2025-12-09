@@ -29,7 +29,7 @@ export function Footer() {
                     <p>WhatsApp: +62xxx</p>
                 </div>
             </div>
-            <Separator className="my-6 border-[#B76E79]/50" />
+            <Separator className="my-6" />
             <div className="text-center text-sm text-muted-foreground">
                 © {new Date().getFullYear()} Brand Skincare. All Rights Reserved.
             </div>
