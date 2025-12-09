@@ -1,11 +1,11 @@
 import Image from "next/image";
 
-import galleryImage1 from '@/images/gallery-image-1.png';
-import galleryImage2 from '@/images/gallery-image-2.png';
-import galleryImage3 from '@/images/gallery-image-3.png';
-import galleryImage4 from '@/images/gallery-image-4.png';
-import galleryImage5 from '@/images/gallery-image-5.png';
-import galleryImage6 from '@/images/gallery-image-6.png';
+import galleryImage1 from '@/public/images/gallery-image-1.png';
+import galleryImage2 from '@/public/images/gallery-image-2.png';
+import galleryImage3 from '@/public/images/gallery-image-3.png';
+import galleryImage4 from '@/public/images/gallery-image-4.png';
+import galleryImage5 from '@/public/images/gallery-image-5.png';
+import galleryImage6 from '@/public/images/gallery-image-6.png';
 
 const galleryImages = [
   { id: 'gallery-1', src: galleryImage1, alt: 'Skincare product display', hint: 'skincare product' },
